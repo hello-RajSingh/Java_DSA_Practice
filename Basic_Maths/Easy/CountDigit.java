@@ -4,13 +4,11 @@
 import java.util.Scanner;
 public class CountDigit{
     static int digitCount(int num){
-        int digit;
         int count = 0;
         if(num == 0){
             return 1;
         }
         while(num != 0){
-            digit = num % 10;
             count++;
             num = num / 10;
         }
