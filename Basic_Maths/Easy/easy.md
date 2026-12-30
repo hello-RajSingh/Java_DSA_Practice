@@ -4,3 +4,4 @@
 - Question 1 : Count the number of digits in an integer.
 - Question 2 : Calculate the Sum of digits of a number
 - Question 3: Check whether a number is a palindrome.
+- Question 4: Reverse the digit of an integer.
