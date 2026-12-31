@@ -7,3 +7,4 @@
 - Question 4: Reverse the digit of an integer.
 - Question 5: Check Whether a number is positive, negative or zero.
 - Question 6: Check Whether Number is Even or Odd.
+- Question 7: Find the largest of three Integers.
