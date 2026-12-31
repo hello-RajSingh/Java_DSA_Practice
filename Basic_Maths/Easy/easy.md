@@ -8,3 +8,5 @@
 - Question 5: Check Whether a number is positive, negative or zero.
 - Question 6: Check Whether Number is Even or Odd.
 - Question 7: Find the largest of three Integers.
+- Question 8: Find the sum of the first N Natural numbers.
+- Question 9: Calculate the Factorial of N.
