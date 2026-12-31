@@ -10,3 +10,5 @@
 - Question 7: Find the largest of three Integers.
 - Question 8: Find the sum of the first N Natural numbers.
 - Question 9: Calculate the Factorial of N.
+- Question 10: Print the Multiplication table of an Number.
+- Question 11: Count how many Even and Odd digits a number contains.
