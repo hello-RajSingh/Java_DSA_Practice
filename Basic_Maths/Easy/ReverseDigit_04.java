@@ -2,7 +2,7 @@
 // Reverse the digits of an integer
 // Integer overflow is not handled in this program
 import java.util.Scanner;
-public class ReverseDigit {
+public class ReverseDigit_04 {
     static int reverseDigit(int num){
         int rev = 0;
         while(num != 0){

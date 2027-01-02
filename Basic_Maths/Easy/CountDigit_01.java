@@ -2,7 +2,7 @@
 // Count the number of digits in an integer.
 
 import java.util.Scanner;
-public class CountDigit{
+public class CountDigit_01{
     static int digitCount(int num){
         int count = 0;
         if(num == 0){

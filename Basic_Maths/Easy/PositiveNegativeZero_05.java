@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class PositiveNegativeZero{
+public class PositiveNegativeZero_05{
     // Check Whether a number is positive, negative or zero.
 
     static int positiveNegativeChecker(double num){

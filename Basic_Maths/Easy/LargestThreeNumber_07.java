@@ -1,7 +1,7 @@
 
 import java.util.Scanner;
 
-public class LargestThreeNumber {
+public class LargestThreeNumber_07 {
 
     // Find the largest among three numbers.
 

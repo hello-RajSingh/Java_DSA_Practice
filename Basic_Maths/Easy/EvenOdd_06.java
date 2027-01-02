@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class EvenOdd {
+public class EvenOdd_06 {
     // Check Whether Number is Even or Odd.
 
     static int evenOddChecker(int num){

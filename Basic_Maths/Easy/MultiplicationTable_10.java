@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class MultiplicationTable {
+public class MultiplicationTable_10 {
     // Print the Multiplication table of an Number.
 
     static void multiplicationTable(int n){

@@ -1,7 +1,7 @@
 
 // Check whether a number is a palindrome
 import java.util.Scanner;
-public class PalindromeNumber {
+public class PalindromeNumber_03 {
     static boolean palindromeNumber(int num){
         if(num < 0){
             return false;

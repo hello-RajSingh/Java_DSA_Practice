@@ -1,7 +1,7 @@
 
 import java.util.Scanner;
 
-public class SumofN {
+public class SumofN_08 {
 
     // Find the sum of the first N Natural numbers.
 

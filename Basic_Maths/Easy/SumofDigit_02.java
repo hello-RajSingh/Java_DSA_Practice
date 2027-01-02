@@ -2,7 +2,7 @@
 // Calculate the Sum of digits of a number
 
 import java.util.Scanner;
-public class SumofDigit {
+public class SumofDigit_02 {
     static int sumDigit(int num){
         int digit;
         int sum = 0;

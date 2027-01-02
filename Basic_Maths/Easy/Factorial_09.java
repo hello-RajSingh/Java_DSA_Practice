@@ -1,7 +1,7 @@
 
 import java.util.Scanner;
 
-public class Factorial {
+public class Factorial_09 {
     // Calculate the Factorial of N.
 
     // long overflow is not handled in this program.
